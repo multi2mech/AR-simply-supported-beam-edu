@@ -53,6 +53,7 @@ public class LoadingScheme : MonoBehaviour
         
         constraints.Add(new Constraint(name: "Hinge", positionRatio: 0, type: ConstraintType.Hinge, internalQ: true, movableQ : false));
         constraints.Add(new Constraint(name: "Roller", positionRatio: (float)ratio_roller, type: ConstraintType.Roller, internalQ: true, movableQ: true));
+        constraints.Add(new Constraint(name: "Hinge", positionRatio: 1, type: ConstraintType.Hinge, internalQ: true, movableQ : false));
 
         GameObject parentObject = gameObject.transform.parent.gameObject;
 
