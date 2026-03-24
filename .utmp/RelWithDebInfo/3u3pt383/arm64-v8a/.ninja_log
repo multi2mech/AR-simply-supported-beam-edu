@@ -1,10 +1,19 @@
 # ninja log v5
-2	499	1741272838349004432	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	eda176ee1b45eb50
-1	505	1741272838355501914	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	877b48e30a5531c2
-2	517	1741272838367491174	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	a48a555ec8fdd352
-1	517	1741272838368141547	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f83a5a4b987d01ef
-3	564	1741272838414119258	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	201336b4c90d1408
+759	872	1741272838720561528	/Users/alessandromastrofini/LocalFiles/GameUnity/AR-simply-supported-beam-edu/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3u3pt383/obj/arm64-v8a/libgame.so	79ca0e7817818e72
+0	759	1741272838610495903	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	eecbe470523bd49d
 1	593	1741272838443837763	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	46214ff1351b2370
 2	703	1741272838554538552	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8e8493706d247196
-0	759	1741272838610495903	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	eecbe470523bd49d
-759	872	1741272838720561528	/Users/alessandromastrofini/LocalFiles/GameUnity/AR-simply-supported-beam-edu/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3u3pt383/obj/arm64-v8a/libgame.so	79ca0e7817818e72
+3	564	1741272838414119258	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	201336b4c90d1408
+2	517	1741272838367491174	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	a48a555ec8fdd352
+1	517	1741272838368141547	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f83a5a4b987d01ef
+1	505	1741272838355501914	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	877b48e30a5531c2
+2	499	1741272838349004432	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	eda176ee1b45eb50
+1	6146	1774000215209813491	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	eda176ee1b45eb50
+1	6153	1774000215217598969	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	877b48e30a5531c2
+1	6166	1774000215230023917	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f83a5a4b987d01ef
+2	6171	1774000215235823723	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	a48a555ec8fdd352
+2	6209	1774000215273108151	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	201336b4c90d1408
+1	6239	1774000215303364102	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	46214ff1351b2370
+1	6344	1774000215407436072	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8e8493706d247196
+0	6426	1774000215489407695	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	eecbe470523bd49d
+6426	10095	1774000219153823281	/Users/alessandromastrofini/LocalFiles/GameUnity/AR-simply-supported-beam-edu/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3u3pt383/obj/arm64-v8a/libgame.so	79ca0e7817818e72
