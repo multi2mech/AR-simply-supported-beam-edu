@@ -7413,7 +7413,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &544226829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9427,7 +9427,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3c97e3266d30496c990e08ff88f9a6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  E: 2e+11
+  E: 8e+10
   A: 0.8
   I: 0.001066667
   LoadingScheme: {fileID: 1093893635}
@@ -14857,7 +14857,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ratio_roller: 0.5
   ratio_load: 0.7
-  force: 80000000000000
+  force: 160000000000000
   numRows: 18
   numCols: 18
   meshGenerator: {fileID: 1211247053}
@@ -25425,7 +25425,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1865900954
 Transform:
   m_ObjectHideFlags: 0
