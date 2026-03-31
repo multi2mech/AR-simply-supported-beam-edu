@@ -115,24 +115,42 @@ public class LoadingScheme : MonoBehaviour
     void UpdateMatrix(){
         // Note that each row need exactly numCols elements
 
-        double[] row1 = {0, 0, 0, 1/(E*I), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row2 = {0, 0, 0, 0, 0, -1/(E*A), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row3 = {0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row4 = {1/(E*I)*Math.Pow(zF_s0,3)/6, 1/(E*I)*Math.Pow(zF_s0,2)/2, 1/(E*I)*zF_s0, 1/(E*I), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row5 = {0, 0, 0, 0, 1/(E*A)*zF_s0, 1/(E*A), 0, 0, 0, 0, 0, -1/(E*A), 0, 0, 0, 0, 0, 0};
-        double[] row6 = {1/(E*I)*Math.Pow(zF_s0,2)/2, 1/(E*I)*zF_s0, 1/(E*I), 0, 0, 0, 0, 0, -1/(E*I), 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row7 = {-1/(E*I)*Math.Pow(zF_s0,3)/6, -1/(E*I)*Math.Pow(zF_s0,2)/2, -1/(E*I)*zF_s0, -1/(E*I), 0, 0, 0, 0, 0, 1/(E*I), 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row8 = {1*zF_s0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
-        double[] row9 = {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0};
-        double[] row10 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1/(E*A)*zF_s1, 1/(E*A), 0, 0, 0, 0, 0, -1/(E*A)};
-        double[] row11 = {0, 0, 0, 0, 0, 0, 1/(E*I)*Math.Pow(zF_s1,2)/2, 1/(E*I)*zF_s1, 1/(E*I), 0, 0, 0, 0, 0, -1/(E*I), 0, 0, 0};
-        double[] row12 = {0, 0, 0, 0, 0, 0, -1/(E*I)*Math.Pow(zF_s1,3)/6, -1/(E*I)*Math.Pow(zF_s1,2)/2, -1/(E*I)*zF_s1, -1/(E*I), 0, 0, 0, 0, 0, 1/(E*I), 0, 0};
-        double[] row13 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0};
-        double[] row14 = {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0};
-        double[] row15 = {0, 0, 0, 0, 0, 0, 1*zF_s1, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0};
-        double[] row16 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0};
-        double[] row17 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0};
-        double[] row18 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1*zF_s2, -1, 0, 0, 0, 0};
+   // v(0) = 0
+        double[] row1 = { 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0,0,0,0,0,0,0  };
+        // w(0) = 0
+        double[] row2 = {0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0,0,0,0,0,0,0 };
+        // M(0) = 0
+        double[] row3 = { 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,0,0,0,0,0,0 };
+        // phiab=0
+        double[] row4 = { Math.Pow(zF_s0, 2)/2.0, zF_s0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+        // phibf=0
+        double[] row5 = { 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+        // vab=vbf
+        double[] row6 = { Math.Pow(zF_s0, 3)/6.0,  Math.Pow(zF_s0, 2)/2.0, zF_s0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0};
+        // wb=wbf
+        double[] row7 = {0, 0, 0, 0, zF_s0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0};
+        // mbfzF_s1=mfc0
+        double[] row8 = { 0, 0, 0, 0, 0, 0, zF_s1, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0};
+        // nbfzF_s1=nfc0
+        double[] row9 = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1, 0};
+        // tab=tbf
+        double[] row10 = {1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+        // nab=nbf-
+        double[] row11 = {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -1,0, 0, 0, 0, 0, 0, 0 };
+        // vbf(zF_s1) = vfc(0)
+        double[] row12 = {0, 0, 0, 0, 0, 0, Math.Pow(zF_s1, 3)/6.0, Math.Pow(zF_s1, 2)/2.0, zF_s1, 1, 0, 0, 0, 0, 0, -1, 0, 0};
+        //wbf(zF_s1) = wfc(0)
+        double[] row13 = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, zF_s1, 1, 0, 0, 0, 0, 0, -1};
+        //phibf(zF_s1) = phic(0)
+        double[] row14 ={ 0, 0, 0, 0, 0, 0, Math.Pow(zF_s1, 2)/2.0, zF_s1, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0};
+        //vfczF_s2=0
+        double[] row15 =  { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, Math.Pow(zF_s2, 3)/6.0, Math.Pow(zF_s2, 2)/2.0, zF_s2, 1, 0, 0 };
+        //wfczF_s2=0
+        double[] row16 =    { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, zF_s2, 1};
+        //mfczF_s2=0
+        double[] row17 =    { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, zF_s2, 1, 0, 0, 0, 0 };
+        // tzF_s1=-force
+        double[] row18 =    { 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
 
         // Set rows collection for the matrix
         List<double[]> rows = new List<double[]>
@@ -160,7 +178,7 @@ public class LoadingScheme : MonoBehaviour
        
         vector = new double[]
         {
-           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -force_scaled, 0, 0, 0, 0
+          0, 0, 0, 0, 0, 0, 0, 0, 0, 0,0, 0,0,0,0,0,0,-force_scaled
         };
     }
 
